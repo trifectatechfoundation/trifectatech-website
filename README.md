@@ -2,7 +2,7 @@
 
 ## installation and setup
 
-See [getzola.org](https://www.getzola.org/).
+Run `./bin/install-zola.sh` or see [getzola.org](https://www.getzola.org/).
 
 ## serve
 
