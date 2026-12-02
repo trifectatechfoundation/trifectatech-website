@@ -29,26 +29,22 @@ This work is supported by [Sovereign Tech Agency](https://sovereign.tech).
 
 ### Future work
 
-**Internationalization**
-
-* Translating messages	
-
 **Improved Cross-platform Compatibility**
 
-* Port sudo and su to other platforms (MacOS, NetBSD)
+* Port sudo-rs to other platforms (MacOS, NetBSD, OpenBSD)
 * Course-grained shell escape prevention (NOEXEC) on all supported platforms
 
-**Usability Enhancements**
+**Usability and Security Enhancements**
 
+* Be able to use sudo-rs without SUID-bit
 * Support reading the doas configuration file
-* A migration guide and FAQ for users
 
 **Enterprise features**
 
+* Retrieving a centralized `/etc/sudoers` configuration over a trusted network
 * Fine-grained shell escape prevention (NOINTERCEPT) on Linux
 * SELinux support
-* Improved audit trails (i.e. session recording)
-* sudoreplay
+* A migration guide
 
 --- 
 
@@ -97,7 +93,7 @@ more efficient command execution
 * Improved environment handling (SETENV)
 * Customizable password prompt that can display more of the authentication context
 
-This work is funded by [NLnet Foundation](https://nlnet.nl/project/sudo-rs/) and the [Ministry of the Interior of the Netherlands](https://www.government.nl/ministries/ministry-of-the-interior-and-kingdom-relations).
+This milestone was funded by [NLnet Foundation](https://nlnet.nl/project/sudo-rs/) and the [Ministry of the Interior of the Netherlands](https://www.government.nl/ministries/ministry-of-the-interior-and-kingdom-relations).
 
 **Milestone 5: Features for Mainstream Adoption by Linux Distributions**
 
@@ -106,4 +102,11 @@ This work is funded by [NLnet Foundation](https://nlnet.nl/project/sudo-rs/) and
 * sudoedit
 * Support for Linux Kernels prior to version 5.9
 
-This work is supported by [Canonical](https://discourse.ubuntu.com/t/carefully-but-purposefully-oxidising-ubuntu/56995).
+This milestone was supported by [Canonical](https://discourse.ubuntu.com/t/carefully-but-purposefully-oxidising-ubuntu/56995).
+
+**Increment: Internationalization and Adaptability**
+
+* Support for localization, using the users' locale to determine the language of user-facing messages
+* Askpass helper support
+
+This increment was funded by the [Sovereign Tech Agency](https://sovereign.tech/)

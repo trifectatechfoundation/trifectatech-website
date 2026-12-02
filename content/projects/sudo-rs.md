@@ -49,9 +49,9 @@ Sudo-rs is part of our [Privilege Boundary initiative](/initiatives/privilege-bo
 ### About
 
 Sudo-rs was [first released](https://www.memorysafety.org/blog/sudo-first-stable-release/) on Aug 29, 2023. 
-It has since been packaged for Debian, Fedora and Ubuntu and is also being adopted by security-focused distributions such as NixOS and Wolfi Linux, and [AerynOS](https://aerynos.com/), an experimental next evolution in Linux distribution.
+It has since been packaged for Debian, Fedora, Ubuntu, NixOS and FreeBSD. It has also been adopted as the standard privilege boundary tool on specialized Linux distributions such as [Wolfi](https://github.com/wolfi-dev), [Nura (formerly PostmarketOS)](https://nura.eco) and [AerynOS](https://aerynos.com/).
 
-In October 2025, `sudo-rs` [became the default sudo in Ubuntu 25.10](https://canonical.com/blog/canonical-releases-ubuntu-25-10-questing-quokka).
+In October 2025, `sudo-rs` [became the default sudo in Ubuntu](https://canonical.com/blog/canonical-releases-ubuntu-25-10-questing-quokka).
 
 We'd like to thank Todd Miller, maintainer of the original sudo utility, for his advice and guidance on our implementation.
 
