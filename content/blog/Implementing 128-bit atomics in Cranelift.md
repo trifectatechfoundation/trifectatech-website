@@ -2,7 +2,7 @@
 title = "Implementing 128-bit atomics in Cranelift"
 slug = "implementing-128-bit-atomics-in-cranelift"
 authors = ["Aelin Reidel"]
-date = "2026-10-28"
+date = "2026-12-02"
 
 [taxonomies]
 tags = ["cranelift", "cg_clif", "rustc_codegen_cranelift"]
@@ -13,7 +13,7 @@ The [Cranelift](https://cranelift.dev/)-based code generation backend for rustc,
 
 <!-- more -->
 
-Currently, two patches ([1](https://github.com/rust-lang/rustc_codegen_cranelift/blob/81d9867897fac3ccbd26af70eab6c5c6528c6f60/patches/0027-stdlib-128bit-atomic-operations.patch), [2](https://github.com/rust-lang/rustc_codegen_cranelift/blob/81d9867897fac3ccbd26af70eab6c5c6528c6f60/patches/0027-sysroot_tests-128bit-atomic-operations.patch)) are necessary to compile the standard library with Cranelift. This is because Cranelift doesn't support 128-bit atomics on all targets yet. The x86_64 backend [supports them since the end of 2024](https://github.com/bytecodealliance/wasmtime/pull/9459), but notably, AArch64 support was missing at the time and had an [open issue](https://github.com/bytecodealliance/wasmtime/issues/10835) asking to support it since mid-2025.
+Currently, two patches ([1](https://github.com/rust-lang/rustc_codegen_cranelift/blob/81d9867897fac3ccbd26af70eab6c5c6528c6f60/patches/0027-stdlib-128bit-atomic-operations.patch), [2](https://github.com/rust-lang/rustc_codegen_cranelift/blob/81d9867897fac3ccbd26af70eab6c5c6528c6f60/patches/0027-sysroot_tests-128bit-atomic-operations.patch)) are necessary to compile the standard library with Cranelift. This is because Cranelift doesn't support 128-bit atomics on all targets yet. The x86_64 backend [has supported them since the end of 2024](https://github.com/bytecodealliance/wasmtime/pull/9459), but notably, AArch64 support was missing at the time and had an [open issue](https://github.com/bytecodealliance/wasmtime/issues/10835) asking to support it since mid-2025.
 
 I was recently tasked with implementing the necessary bits to support 128-bit atomics in the AArch64 backend as part of my starter projects at Trifecta Tech, with the goal to finally get rid of the patches to the Rust standard library.
 
@@ -35,7 +35,7 @@ However, we cannot make use of these extensions because they are not part of the
 
 Cranelift is written first and foremost for [wasmtime](https://docs.wasmtime.dev/), a WebAssembly runtime. This means that its model of atomics is heavily influenced by WebAssembly's needs. Most importantly, WebAssembly [requires sequentially consistent memory ordering](https://github.com/WebAssembly/threads/blob/main/proposals/threads/Overview.md#atomic-memory-accesses) for atomic memory accesses. This is relevant for us on ARM, because there atomic load instructions instead only have acquire semantics, and atomic stores have release semantics.
 
-All the atomic operations we are going to be implementing have to be implemented sequentially consistent.
+All the atomic operations we are going to be implementing have to be implemented sequentially consistently.
 
 ## Learning from LLVM
 
@@ -88,7 +88,7 @@ It simply attempts to store back the loaded value in a loop. Because it uses the
 
 Cranelift lives inside the [wasmtime](https://github.com/bytecodealliance/wasmtime/) monorepository, and fortunately we'll mostly be working with a very small part of the wasmtime codebase, all of which except for some tests resides inside the [cranelift/codegen/](https://github.com/bytecodealliance/wasmtime/tree/main/cranelift/codegen) directory.
 
-As an example, we'll be implementing the 128-bit atomic load, the other operations are quite similar and only require generating slightly more complex instruction sequences.
+As an example, we'll be implementing the 128-bit atomic load; the other operations are quite similar and only require generating slightly more complex instruction sequences.
 
 ### Finding a starting point
 
@@ -593,7 +593,7 @@ The solution here is to mark them as `reg_early_def` instead, which means that t
 
 ### Upstreaming
 
-Once I was done with the implementation of all the operations, I opened a [pull request](https://github.com/bytecodealliance/wasmtime/pull/14475) to Cranelift with the changes. Timing-wise, this lined up conveniently with the [Cranelift weekly meeting](https://github.com/bytecodealliance/meetings/tree/main/cranelift), which I was able to attend thanks to [bjorn3](https://github.com/bjorn3) who came up with the idea and shared the meeting link with me shortly before.
+Once I was done with the implementation of all the operations, I opened a [pull request](https://github.com/bytecodealliance/wasmtime/pull/14475) to Cranelift with the changes. Timing-wise, this lined up conveniently with the [Cranelift weekly meeting](https://github.com/bytecodealliance/meetings/tree/main/cranelift), which I was able to attend thanks to [bjorn3](https://github.com/bjorn3), who came up with the idea and shared the meeting link with me shortly before.
 
 This turned out to be immensely helpful, because review capacity in wasmtime was very scarce due to a plethora of security issues reported at the time. Fortunately, in the meeting, [Jimmy](https://github.com/theotherjimmy) volunteered to review my PR and it was merged shortly afterwards.
 
