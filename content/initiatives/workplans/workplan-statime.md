@@ -4,7 +4,7 @@ slug = "statime"
 template = "initiatives/workplans/workplan.html"
 
 [extra]
-backLink = "projects/statime"
+backLink = "projects/ntpd-rs"
 backTitle = "Back to project: Statime"
 +++
 

@@ -11,7 +11,6 @@ summary = "<p>Reliable, securely synchronized time is a building block for the I
 
 projects = [
     "ntpd-rs",
-    "statime",
     "sectime"
 ]
 
@@ -61,9 +60,13 @@ In July of 2026, work started to prepare ntpd-rs to become [the default time syn
 
 In November 2026, we announced [sectime.org](https://sectime.org), the service that offers secure time to the Internet, see our blog post [Introducing sectime.org: a pool of secure time servers](/blog/sectime-org-a-pool-of-secure-time-servers).
 
+<!-- In December 2026, [we announced version 2.0 of ntpd-rs and its new name: Statime](/blog/new-name-for-ntpd-rs-statime). The new version, is a multi-protocol time utility offering PTP, NTP, NTS and CSPTP support.  -->
+
+*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">Notice: The original, previously separate project, Statime PTP, is now part of the new Statime. The old Statime PTP project page can be found [here](/projects/statime-ptp).</span>* 
+
 ### Roadmap
 
-See the [ntpd-rs](/projects/ntpd-rs), [Statime](/projects/statime) and [Sectime.org](/projects/sectime) project pages.
+See the [ntpd-rs](/projects/ntpd-rs) and [Sectime.org](/projects/sectime) project pages.
 
 
 
