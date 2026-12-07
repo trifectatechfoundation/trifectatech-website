@@ -8,6 +8,13 @@
     {% if length > 0 -%}
     <div class="hero-menu">
         <ul>
+            {% set custom_links = page.extra.custom_menu_links %}
+            {% if custom_links -%}
+                {% for link in custom_links %}
+                <li><a href="{{link.href}}" class="btn btn-secondary">{{ link.name }}</a></li>
+                {% endfor %}
+            {% endif -%}
+            
             {% set projects = page.extra.projects %}
             {% for project in projects %}
             <li><a href="/projects/{{project}}" class="btn btn-secondary">{{ project }}</a></li>

@@ -9,8 +9,8 @@ summary = "<p>Tbd</p>"
 
 links = [
     { name = "GitHub", href = "https://github.com/trifectatechfoundation/statime" },
-    { name = "Docs 1.9", href = "https://docs.ntpd-rs.pendulum-project.org/1.9.0/" },
-    { name = "Docs 2.x", href = "https://docs.ntpd-rs.pendulum-project.org/main/" },
+    { name = "Docs", href = "https://docs.ntpd-rs.pendulum-project.org/" },
+    { name = "Roadmap", href = "#roadmap" },
     { name = "News", href = "#news" }
 ]
 
@@ -40,7 +40,7 @@ blogposts = [
 ]
 +++
 
-*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">**Notice:** In December 2026, [we announced version 2.0 of ntpd-rs](/blog/new-name-for-ntpd-rs-statime) and the change to its new name: **Statime**. The new version, is a multi-protocol time utility offering NTP, NTS and CSPTP support.</span>* 
+*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">**Notice:** Statime was formerly named ntpd-rs. In December 2026, we announced the name change, as of version 2.0. [This blog post](/blog/new-name-for-ntpd-rs-statime#when-will-this-happen-and-what-are-the-consequences) has the specifics. The 1.9 version and any 1.9.x update versions will remain available under the ntpd-rs name. Also see the [1.9 documentation](https://docs.ntpd-rs.pendulum-project.org/1.9.0/).</span>* 
 
 Statime is a tool for synchronizing your computer's clock, implementing the Network Time Protocol (NTP), Client Server Precision Time Protocol (CSPTP) and Network Time Security (NTS) protocols. It is written in Rust, with a focus on security and stability, and includes both client and server support.
 
@@ -58,10 +58,11 @@ Additionally, work is in progress to support PTP in Statime as part of our quest
 
 ### Roadmap
 
-- 2026 Q3: Support for [NTS extensions for enabling pools](https://datatracker.ietf.org/doc/draft-venhoek-nts-pool/)
 - 2026 Q4: Experimental Client Server PTP with NTS (funded by [Meinberg](https://www.meinbergglobal.com/))
 - 2026 Q4: New clock synchronization library (funded by [NLnet](https://nlnet.nl/project/ntpd-rs-NTPv5/))
 - 2027 Q1: Release of Statime 2.0
+
+See the [Statime workplan](/initiatives/workplans/statime) for details.
 
 ### History
 

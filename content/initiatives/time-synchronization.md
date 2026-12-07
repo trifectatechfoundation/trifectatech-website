@@ -14,6 +14,10 @@ projects = [
     "sectime"
 ]
 
+custom_menu_links = [
+    { name = "ntpd-rs", href = "/projects/statime" }
+]
+
 funders = [
     "nlnetfoundation",
     "ngi-zero-core",
