@@ -20,6 +20,8 @@ Our Network Time Protocol implementation, **[ntpd-rs](https://github.com/pendulu
 
 The specification of version 5 has been under development at the [Internet Engineering Task Force (IETF)](https://www.ietf.org/) for a couple of years. As the draft spec is nearing maturity, we feel it is time for a release in the wild.
 
+{{ <statime_notice /> }}
+
 ## What is NTPv5?
 
 NTPv5 is the next major revision of the [Network Time Protocol (NTP)](https://en.wikipedia.org/wiki/Network_Time_Protocol). NTP is a foundational internet technology that allows hosts - billions of phones, computers, laptops and servers - to obtain the current time of day from time servers.

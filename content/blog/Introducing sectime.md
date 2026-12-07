@@ -53,7 +53,7 @@ sectime.org, like the NTP pool, relies on organizations and volunteers for hosti
 
 For full instructions on how to join or use the pool, go to the [sectime.org](https://sectime.org) website.
 
-*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">Note: existing time sync utilities don't yet support NTS pooling for all use cases. For the remaining cases, we provide modified versions of well-known utilities, chrony and NTPsec, alongside our own implementation, ntpd-rs, which has full support out of the box.</span>* 
+*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">Note: existing time sync utilities don't yet support NTS pooling for all use cases. For the remaining cases, we provide modified versions of well-known utilities, chrony and NTPsec, alongside our own implementation, Statime (formerly: ntpd-rs), which has full support out of the box.</span>* 
 
 ### Thank you
 This project is funded by the Internet Corporation for Assigned Names and Numbers (ICANN) through the ICANN Grant Program. Thanks to its support, sectime.org now implements both NTS pool proposals we introduced in an earlier blog post, [Enabling pools in NTS](https://trifectatech.org/blog/enabling-pools-in-nts/).   

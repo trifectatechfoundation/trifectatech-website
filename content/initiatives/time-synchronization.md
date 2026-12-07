@@ -10,9 +10,12 @@ category = ["infrastructure"]
 summary = "<p>Reliable, securely synchronized time is a building block for the Internet and other critical infrastructure.</p>"
 
 projects = [
-    "ntpd-rs",
     "statime",
     "sectime"
+]
+
+custom_menu_links = [
+    { name = "ntpd-rs", href = "/projects/statime" }
 ]
 
 funders = [
@@ -53,17 +56,21 @@ This initiative provides modern, memory-safe implementations of the Network Time
 
 ### What We've Done
 
-Our Network Time Protocol implementation, ntpd-rs, is stable. It is packaged for, for example, Fedora, Debian and Ubuntu and [deployed at Let's Encrypt](https://letsencrypt.org/2024/06/24/ntpd-rs-deployment).
+Our Network Time Protocol implementation, Statime (formerly: ntpd-rs), is stable. It is packaged for, for example, Fedora, Debian and Ubuntu and [deployed at Let's Encrypt](https://letsencrypt.org/2024/06/24/ntpd-rs-deployment).
 
 In 2025, we started work on a pool management system for NTS servers to facilitate the adoption of Network Time Security (NTS). This project completes in early 2027, see the [Sectime.org](/projects/sectime) project page.
 
-In July of 2026, work started to prepare ntpd-rs to become [the default time synchronization utility on Ubuntu](/blog/announcing-ntpd-rs-as-default-on-ubuntu/).
+In July of 2026, work started to prepare Statime to become [the default time synchronization utility on Ubuntu](/blog/announcing-ntpd-rs-as-default-on-ubuntu/).
 
 In November 2026, we announced [sectime.org](https://sectime.org), the service that offers secure time to the Internet, see our blog post [Introducing sectime.org: a pool of secure time servers](/blog/sectime-org-a-pool-of-secure-time-servers).
 
+In December 2026, [we announced version 2.0](/blog/new-name-for-ntpd-rs-statime) and the name change from ntpd-rs to its new name: Statime. The new version is a multi-protocol time utility offering NTP, NTS and CSPTP support.
+
+*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">Notice: The original, previously separate project, Statime PTP, is now part of the new Statime. The old Statime PTP project page can be found [here](/projects/statime-ptp).</span>* 
+
 ### Roadmap
 
-See the [ntpd-rs](/projects/ntpd-rs), [Statime](/projects/statime) and [Sectime.org](/projects/sectime) project pages.
+See the [Statime](/projects/ntpd-rs) and [Sectime.org](/projects/sectime) project pages.
 
 
 
