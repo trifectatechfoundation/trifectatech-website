@@ -40,17 +40,17 @@ blogposts = [
 ]
 +++
 
-*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">**Notice:** Statime was formerly named ntpd-rs. In December 2026, we announced the name change, as of version 2.0. [This blog post](/blog/new-name-for-ntpd-rs-statime#when-will-this-happen-and-what-are-the-consequences) has the specifics. The 1.9 version and any 1.9.x update versions will remain available under the ntpd-rs name. Also see the [1.9 documentation](https://docs.ntpd-rs.pendulum-project.org/1.9.0/).</span>* 
-
 Statime is a tool for synchronizing your computer's clock, implementing the Network Time Protocol (NTP), Client Server Precision Time Protocol (CSPTP) and Network Time Security (NTS) protocols. It is written in Rust, with a focus on security and stability, and includes both client and server support.
 
 Statime is part of our [Time synchronization initiative](/initiatives/time-synchronization/).
+
+*<span style="padding: 10px;display: inline-block;font-size: smaller; border: 1px solid rgba( 230, 154, 141, 0.5)">**Notice:** Statime was formerly named ntpd-rs. In December 2026, we announced the name change, as of version 2.0. [This blog post](/blog/new-name-for-ntpd-rs-statime#when-will-this-happen-and-what-are-the-consequences) has the specifics. The 1.9 version and any 1.9.x update versions will remain available under the ntpd-rs name. Also see the [1.9 documentation](https://docs.ntpd-rs.pendulum-project.org/1.9.0/).</span>* 
 
 ### What we've done
 
 Statime is stable. It is packaged for, for example, Fedora, Debian and Ubuntu and [deployed at Let's Encrypt](https://letsencrypt.org/2024/06/24/ntpd-rs-deployment).
 
-## What's next
+### What's next
 
 2026 will see major developments for Statime, including support for NTS pooling and CSPTP, resulting in the release of Statime 2.0 at the end of the year.
 
