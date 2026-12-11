@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block meta_content %}
+{{ super() }}
+<meta name="robots" content="noindex">
+{% endblock meta_content %}
+
+{% block content %}
+<div class="paragraph blog markdown">
+    <div class="blog-item">
+        <article>
+            <div class="blog-body">
+                {{ page.content | safe }}
+                <hr />
+            </div>
+        </article>
+    </div>
+</div>
+{% endblock content %}
