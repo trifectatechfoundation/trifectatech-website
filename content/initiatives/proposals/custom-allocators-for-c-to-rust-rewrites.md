@@ -68,7 +68,7 @@ Rust matching C performance is crucial for the success of our projects. We regul
 
 In the vein of these recent `rust-lang/rust` PRs:
 
-- [optimize `Layout::repeat_packed`](https://github.com/rust-lang/rust/pull/1668960)
+- [optimize `Layout::repeat_packed`](https://github.com/rust-lang/rust/pull/166896)
 - [optimize `ArrayWindows::nth`](https://github.com/rust-lang/rust/pull/166663)
 - [add `Zip::nth` fast path](https://github.com/rust-lang/rust/pull/166598)
 
